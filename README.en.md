@@ -13,6 +13,29 @@ Cross-host sessions / live dashboards / usage & context pressure / one-click lau
 
 </div>
 
+> **The problem**: DSH is built around one machine and one workspace. Once your work spans hosts, sessions, run state and usage scatter across tabs — you can't pick up, can't see, can't account for it.
+>
+> **What dsh-fleet does**: puts every DSH instance into one sidebar — cross-host sessions, live dashboards, usage and budgets, context pressure, and one-click launch, all on one page.
+
+## Quick start (30 seconds)
+
+```bash
+git clone https://github.com/czhmisaka/dsh-fleet.git ~/.dsh/profiles/web/plugins/dsh-fleet
+# In DSH → Plugins, run install_bundle and pick the directory, then restart DSH
+# Open the "Multi-host" sidebar entry → add an instance → see the cross-host session list
+```
+
+> Managing several hosts (master + agents)? See [full install](#quick-start).
+
+## What you get
+
+- **Cross-host session list** — every host's sessions, running state and subagents, with search and a running-only filter.
+- **Live dashboards** — CPU / memory / disk / GPU embedded per instance in an isolated iframe.
+- **One-click launch** — pick host / workspace / model and open the new session directly.
+- **Usage & budgets** — tokens, spend, cache hits and context pressure, split by host / model / session.
+- **DSH assistant dock** — one-line summary, running sessions, dispatch, resume and budget edits.
+- **Secure by default** — remote cookies stay on the master; proxies bind `127.0.0.1`.
+
 <img src="docs/assets/preview.en.svg" alt="dsh-fleet UI preview (with the DSH assistant dock)" width="100%">
 
 ## Why dsh-fleet
@@ -194,7 +217,6 @@ The full history lives in **[CHANGELOG.md](CHANGELOG.md)** (changes, fixes and u
 
 | Version | Date | Theme |
 |---|---|---|
-| [v0.6.0](CHANGELOG.md#v0-6-0) | 2026-11-20 | 3D office, speech bubbles, new command, launch fixes |
 | [v0.5.2](CHANGELOG.md#v0-5-2) | 2026-11-19 | Standard CubeSandbox test environment + baked template |
 | [v0.5.1](CHANGELOG.md#v0-5-1) | 2026-11-18 | Draggable sidebars |
 | [v0.5.0](CHANGELOG.md#v0-5-0) | 2026-11-18 | Assistant embeds a native master DSH session |
