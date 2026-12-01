@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="docs/assets/banner.en.svg" alt="dsh-fleet" width="100%">
-
 **One panel for every DeepSeek Harness instance you run.**
 Cross-host sessions / live dashboards / usage & context pressure / one-click launch — all inside the DSH sidebar.
 
 [![DSH](https://img.shields.io/badge/DSH-0.2.2--rc.1-34d399?style=flat-square)](https://github.com/deepseek-ai/deepseek-harness)
 [![License](https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square)](LICENSE)
 [![Plugin](https://img.shields.io/badge/plugin-bundle-a78bfa?style=flat-square)](https://github.com/czhmisaka/dsh-fleet)
+[![Release](https://img.shields.io/github/v/release/czhmisaka/dsh-fleet?style=flat-square)](https://github.com/czhmisaka/dsh-fleet/releases)
 
 [**Quick start**](#quick-start) · [**Features**](#features) · [**Architecture**](#architecture) · [**Config**](#configuration) · [**Changelog**](#changelog) · [**FAQ**](#faq) · [中文](README.md)
 
@@ -24,6 +23,8 @@ git clone https://github.com/czhmisaka/dsh-fleet.git ~/.dsh/profiles/web/plugins
 # In DSH → Plugins, run install_bundle and pick the directory, then restart DSH
 # Open the "Multi-host" sidebar entry → add an instance → see the cross-host session list
 ```
+
+Requires DSH 0.2.x (Web sidebar + plugin manager); agents install the same bundle, no extra service.
 
 > Managing several hosts (master + agents)? See [full install](#quick-start).
 

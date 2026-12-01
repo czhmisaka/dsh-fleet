@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="docs/assets/banner.zh.svg" alt="dsh-fleet" width="100%">
-
 **一个面板，管好你所有的 DeepSeek Harness 实例。**
 多机会话 / 实时看板 / 跨设备用量与上下文压力 / 一键启动会话 —— 全部在 DSH 侧边栏里。
 
@@ -9,8 +7,9 @@
 [![License](https://img.shields.io/badge/license-MIT-22d3ee?style=flat-square)](LICENSE)
 [![Plugin](https://img.shields.io/badge/plugin-bundle-a78bfa?style=flat-square)](https://github.com/czhmisaka/dsh-fleet)
 [![PRs](https://img.shields.io/badge/PRs-welcome-ffb86c?style=flat-square)](https://github.com/czhmisaka/dsh-fleet/pulls)
+[![Release](https://img.shields.io/github/v/release/czhmisaka/dsh-fleet?style=flat-square)](https://github.com/czhmisaka/dsh-fleet/releases)
 
-[**快速开始**](#快速开始) · [**功能**](#功能) · [**架构**](#架构) · [**配置**](#配置) · [**更新历史**](#更新历史) · [**常见问题**](#常见问题) · [English](README.en.md)
+[**30 秒开始**](#30-秒开始) · [**快速开始**](#快速开始) · [**功能**](#功能) · [**架构**](#架构) · [**配置**](#配置) · [**更新历史**](#更新历史) · [**常见问题**](#常见问题) · [English](README.en.md)
 
 </div>
 
@@ -25,6 +24,8 @@ git clone https://github.com/czhmisaka/dsh-fleet.git ~/.dsh/profiles/web/plugins
 # 在 DSH →「插件」里 install_bundle 选择该目录，然后重启 DSH
 # 打开侧边栏「多机」→ 添加实例 → 看到跨机会话列表
 ```
+
+需要 DSH 0.2.x（Web 侧边栏 + 插件管理器）；agent 端只装同一个插件，不需要额外服务。
 
 > 要管理多台机器（master + agent）？看 [完整安装](#快速开始)。
 
